@@ -1,7 +1,7 @@
 # AUTOMATIC CUP CRUSHER MACHINE
 ## PROBLEM DEFINITION
 ### NEED STATEMENT
-An automatic cup crusher machine for reducing the waste storage of cups.
+A Cafeteria/Canteen wants to design an **Automatic cup crusher machine** for disposal of used cups in such a way that the waste occupies minimum volume of storage during its transportation.
 ##### 1.1  QUESTION AND ANSWERS
 S.No.|Questions|Answers|O/C/F
 -----|---------|-------|-----
