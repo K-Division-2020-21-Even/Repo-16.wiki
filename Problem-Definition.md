@@ -11,7 +11,7 @@ S.No.|Questions|Answers|O/C/F
  4|What should be the weight of the machine?|35 kg| Constraint
  5|Should the machine be fixed or portable?|Portable| Objective
  6|How many cups should be crushed every round?|10 cups(approx.)| Constraint
- 7|What is the budget for making the machine?|Rs.6000| Constraint
+ 7|What is the budget for making the machine?|Rs.4000| Constraint
  8|What should be the mode of the source provider?|AC source| Objective
  9|Should the machine indicate after the task is done?|Yes| Function
 10|Does the machine have to be user friendly?|Yes| Objective
