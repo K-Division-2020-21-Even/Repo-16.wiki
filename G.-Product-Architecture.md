@@ -1,6 +1,7 @@
 # Functional Clustering
 
-![new](https://user-images.githubusercontent.com/83571556/122211363-46b34e00-cec4-11eb-90db-31b4eff88598.png)
+
+![Screenshot (165)](https://user-images.githubusercontent.com/83571556/124934748-9fd55400-e022-11eb-8b31-90b2c9a7f674.png)
 
 
 # Identified Sub-Systems
