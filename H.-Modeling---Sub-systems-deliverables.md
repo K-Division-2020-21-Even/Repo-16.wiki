@@ -9,6 +9,7 @@
 ![sensing](https://user-images.githubusercontent.com/83571556/123966712-4b532880-d9d3-11eb-8717-b5947cff33cf.png)
 ## Indication to stop after addition of 10 cups
 ![SS1_CIRCUIT](https://user-images.githubusercontent.com/83571556/123965541-2ca06200-d9d2-11eb-88b0-fc4ca102a379.png)
+![Robotic_arm](https://user-images.githubusercontent.com/83571556/125194603-9f7dc880-e26f-11eb-8426-84b2edaa8689.png)
 
 
 # 3 D Model
