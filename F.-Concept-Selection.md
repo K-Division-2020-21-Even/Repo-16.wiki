@@ -100,4 +100,4 @@ Concept No. 5 | Objective | Score | Justification
 
 # Selected Concept
 
-![Surbi](https://user-images.githubusercontent.com/83571556/122242432-f1396a00-cee0-11eb-9a3a-0c362903893a.jpg)
+
