@@ -102,8 +102,8 @@
 ###  Total current at 12V = 300 mA x 1.2 = 360 mA
 ### Total current at 5V = 1300mA x 1.2 = 1560 mA = 1.5 A
 ##  So the 2 Adapters we choose will be of:-
- 1. 12V and 1A 
- 2. 5V and 1.5 A
+###  1. 12V and 1A 
+###  2. 5V and 1.5 A
 
 
 
