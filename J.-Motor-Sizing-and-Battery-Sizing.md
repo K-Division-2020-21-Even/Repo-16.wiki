@@ -61,11 +61,6 @@
 ### Torque = Force x length
 #### Torque = 2.94 x 0.03 = 0.0882 Nm
 
-***
-
-###  Power = (2 x pi x N x Torque) / 60
-####   Power = (2 x 3.14 x 30 x 0.0882)/60
-####  Power = 16.6/60 = 0.276 Watt
 
 ***
 
@@ -79,7 +74,7 @@
 
 ***
 
-### From the specifications, load current for 30 rpm Servo motor is 1200 mA at 5V
+### From the specifications, load current for the Servo motor is 1200 mA at 5V
 ### Number of Servo motors used = 2
 ### Current required = 2 x 1200 mA = 2400 mA = 2.4 A
 
