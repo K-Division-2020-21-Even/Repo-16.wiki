@@ -64,7 +64,7 @@
 ***
 
 ###  Power = (2 x pi x N x Torque) / 60
-####   Power = (2 x 3.14 x 30 x 0.882)/60
+####   Power = (2 x 3.14 x 30 x 0.0882)/60
 ####  Power = 16.6/60 = 0.276 Watt
 
 ***
