@@ -6,20 +6,23 @@
 
 
 # 3 D MODEL
-![3D](https://user-images.githubusercontent.com/83571556/124630776-5d840980-dea0-11eb-9cc4-e4e41e75b324.png)
+![view2](https://user-images.githubusercontent.com/83571556/125559730-17b9f49c-3863-4df0-b16e-50ddbc73f2fb.png)
 
 
 ## TOP VIEW
-![TOP](https://user-images.githubusercontent.com/83571556/124630747-58bf5580-dea0-11eb-9e3d-b8f5d83d5675.png)
+![top2](https://user-images.githubusercontent.com/83571556/125559719-8a498120-9190-45b7-80cc-f0246db8d65d.png)
 
 ## BOTTOM VIEW
-![BOTTOM](https://user-images.githubusercontent.com/83571556/124630791-607efa00-dea0-11eb-9df7-753e6f2317f2.png)
+![bottom2](https://user-images.githubusercontent.com/83571556/125559691-bfdbdd47-c8dd-4e31-a125-090e5ed53555.png)
 
 ## SIDE VIEW
-![SIDE](https://user-images.githubusercontent.com/83571556/124630734-565cfb80-dea0-11eb-857f-0a78d5a12a25.png)
+![side2](https://user-images.githubusercontent.com/83571556/125559713-c9515b8d-876d-435b-bea5-f934055f2ddd.png)
+
 
 ## FRONT VIEW
-![FRONT](https://user-images.githubusercontent.com/83571556/124630806-64128100-dea0-11eb-8c80-63aa23f1147e.png)
+![front2](https://user-images.githubusercontent.com/83571556/125559770-0c98376f-4b52-41af-8648-a303d5e07c7e.png)
+
+
 
 
 # BILL
