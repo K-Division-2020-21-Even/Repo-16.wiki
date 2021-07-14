@@ -41,7 +41,7 @@
 ***
 
 
-
+#### Selected motor is of 30rpm 
 ###  Power = (2 x pi x N x Torque) / 60
 ####   Power = (2 x 3.14 x 30 x 0.52)/60
 ####  Power = 1.63  Watt
