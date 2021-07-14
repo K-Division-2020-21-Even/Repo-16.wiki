@@ -15,11 +15,12 @@
 # 3 D Model
 ## Cup Entering part
 ![cup_entry](https://user-images.githubusercontent.com/83571556/123950133-fdcdc000-d9c0-11eb-9e05-f1f41f70b8d9.png)
+### Robotic arm
+![Screenshot (181)](https://user-images.githubusercontent.com/83571556/125604851-3ff0a2a0-f496-42ee-beca-d61d2a628f83.png)
 ## Electronic Components
 ### PIR Sensor
 ![PIR](https://user-images.githubusercontent.com/83571556/124088335-793a7a80-da70-11eb-96aa-5e9b8c0ce033.png)
-### Robotic arm
-![Screenshot (181)](https://user-images.githubusercontent.com/83571556/125604851-3ff0a2a0-f496-42ee-beca-d61d2a628f83.png)
+
 
 
 
