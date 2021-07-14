@@ -18,6 +18,9 @@
 ## Electronic Components
 ### PIR Sensor
 ![PIR](https://user-images.githubusercontent.com/83571556/124088335-793a7a80-da70-11eb-96aa-5e9b8c0ce033.png)
+### Robotic arm
+![Screenshot (181)](https://user-images.githubusercontent.com/83571556/125604851-3ff0a2a0-f496-42ee-beca-d61d2a628f83.png)
+
 
 
 ### LCD Screen
