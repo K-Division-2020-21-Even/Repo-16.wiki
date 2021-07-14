@@ -59,7 +59,7 @@
 ***
 
 ### Torque = Force x length
-#### Torque = 2.94 x 0.3 = 0.882 Nm
+#### Torque = 2.94 x 0.03 = 0.0882 Nm
 
 ***
 
