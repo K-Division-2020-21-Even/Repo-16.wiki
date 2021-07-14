@@ -21,8 +21,7 @@ S.No.|Questions|Answers|O/C/F
 14|Does it need wheels for moving from one place to other?|Yes| Objective
 15|Any extra feature to be added?|The machine should turn off on its own once the task is done| Function
 16|Is it required to be hygienic?|Yes| Objective
-17|What is the amount of Voltage source required?|220V| Constraint
-18|Should the waste be stored?|Yes| Function
+17|Should the waste be stored?|Yes| Function
 
 ### 1.2  Basic Survey and Requirements
 
@@ -59,11 +58,11 @@ S.n0.| Constraints
  4| Budget should be under Rs.4000
  5| Users are of 10+ age group
  6| Machine should run for three to four hours daily
- 5| Voltage source should be 10V
+ 
 
 ## Problem definition version 1.2
 
-Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 35kgs, should be able to crush ten cups per round and run for 3 to 4hrs daily, the budget should limit to Rs.4000, the machine should run on 220V source, also age criteria of users is above 10 yrs of age. 
+Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 35kgs, should be able to crush ten cups per round and run for 3 to 4hrs daily, the budget should limit to Rs.4000, also age criteria of users is above 10 yrs of age. 
 
 ### 1.5 Establish Functions
 S.no.| Functions
@@ -75,5 +74,5 @@ S.no.| Functions
 
 ## Problem definition version 1.3
 
-Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 35kgs, should be able to crush ten cups per round and run for 3 to 4hrs daily, the budget should limit to Rs.4000, the machine should run on 220V source, also age criteria of users is above 10 yrs of age. Machine should indicate after completion of task and turn off automatically, also store the crushed waste.
+Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 35kgs, should be able to crush ten cups per round and run for 3 to 4hrs daily, the budget should limit to Rs.4000, also age criteria of users is above 10 yrs of age. Machine should indicate after completion of task and turn off automatically, also store the crushed waste.
 
