@@ -42,7 +42,7 @@
 # Bill of Materials
 ![SS2_bill](https://user-images.githubusercontent.com/83571556/124084933-23b09e80-da6d-11eb-9504-024fb171df56.png)
 
-Subsystem 3- Indication**
+# **Subsystem 3- Indication**
 # Flowchart
 ![ss3](https://user-images.githubusercontent.com/83571556/123948666-4c7a5a80-d9bf-11eb-8b5d-0113f265ad2c.png)
 # Circuit Diagram
