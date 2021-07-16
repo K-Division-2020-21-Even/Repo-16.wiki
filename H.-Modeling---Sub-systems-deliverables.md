@@ -1,16 +1,13 @@
 # **Subsystem 1- Handling Cups**
 # Flowchart
-![flw](https://user-images.githubusercontent.com/83571556/124375256-f3f8d500-dcbe-11eb-9199-582be293b20f.png)
+
+![SENSE](https://user-images.githubusercontent.com/83571556/125922887-cf5b8d42-4c1e-4b8d-b87a-c087b185d9ed.png)
 
 
 
 # Circuit Diagram
 ## Sense Cups
 ![sensing](https://user-images.githubusercontent.com/83571556/123966712-4b532880-d9d3-11eb-8717-b5947cff33cf.png)
-## Indication to stop after addition of 10 cups
-![SS1_CIRCUIT](https://user-images.githubusercontent.com/83571556/123965541-2ca06200-d9d2-11eb-88b0-fc4ca102a379.png)
-![Robotic_arm](https://user-images.githubusercontent.com/83571556/125194603-9f7dc880-e26f-11eb-8426-84b2edaa8689.png)
-
 
 # 3 D Model
 ## Cup Entering part
