@@ -8,20 +8,19 @@ S.No.|Questions|Answers|O/C/F
  1|Should the machine be automatic?|Yes| Objective
  2|What should me the dimensions of the machine?|2ft x 1ft x 1ft| Constraint
  3|What type of cup material should it be able to crush?|Paper/plastic| Objective
- 4|What should be the weight of the machine?|35 kg| Constraint
+ 4|What should be the weight of the machine?|5 kg| Constraint
  5|Should the machine be fixed or portable?|Portable| Objective
- 6|How many cups should be crushed every round?|10 cups(approx.)| Constraint
- 7|What is the budget for making the machine?|Rs.4000| Constraint
- 8|What should be the mode of the source provider?|AC source| Objective
- 9|Should the machine indicate after the task is done?|Yes| Function
-10|Does the machine have to be user friendly?|Yes| Objective
-11|Which age group is going to be the users?|10+| Constraint
-12|In what form should the waste be?|Tiny particles| Objective
-13|What is the working duration of the machine?|2 to 3hrs | Constraint
-14|Does it need wheels for moving from one place to other?|Yes| Objective
-15|Any extra feature to be added?|The machine should turn off on its own once the task is done| Function
-16|Is it required to be hygienic?|Yes| Objective
-17|Should the waste be stored?|Yes| Function
+ 6|What is the budget for making the machine?|Rs.4000| Constraint
+ 7|What should be the mode of the source provider?|AC source| Objective
+ 8|Should the machine indicate after the task is done?|Yes| Function
+ 9|Does the machine have to be user friendly?|Yes| Objective
+ 8|Which age group is going to be the users?|10+| Constraint
+ 9|In what form should the waste be?|Tiny particles| Objective
+10|What is the working duration of the machine?|2 to 3hrs | Constraint
+11|Does it need wheels for moving from one place to other?|Yes| Objective
+12|Any extra feature to be added?|The machine should turn off on its own once the task is done| Function
+13|Is it required to be hygienic?|Yes| Objective
+14|Should the waste be stored?|Yes| Function
 
 ### 1.2  Basic Survey and Requirements
 
@@ -54,15 +53,14 @@ S.n0.| Constraints
 -----|------------
  1| Dimensions should be 2 x 1 x 1ft
  2| Weight should be around 35kgs
- 3| Machine should crush around ten cups per round
- 4| Budget should be under Rs.4000
- 5| Users are of 10+ age group
- 6| Machine should run for three to four hours daily
+ 3| Budget should be under Rs.4000
+ 4| Users are of 10+ age group
+ 5| Machine should run for three to four hours daily
  
 
 ## Problem definition version 1.2
 
-Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 35kgs, should be able to crush ten cups per round and run for 3 to 4hrs daily, the budget should limit to Rs.4000, also age criteria of users is above 10 yrs of age. 
+Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 5kgs, run for 3 to 4hrs daily, the budget should limit to Rs.4000, also age criteria of users is above 10 yrs of age. 
 
 ### 1.5 Establish Functions
 S.no.| Functions
@@ -74,5 +72,5 @@ S.no.| Functions
 
 ## Problem definition version 1.3
 
-Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 35kgs, should be able to crush ten cups per round and run for 3 to 4hrs daily, the budget should limit to Rs.4000, also age criteria of users is above 10 yrs of age. Machine should indicate after completion of task and turn off automatically, also store the crushed waste.
+Design a automatic portable paper/plastic cup crusher machine which is hygienic and user-friendly. Machine must not exceed the dimensions of 3x2x3ft and weight should be less than 5kgs, run for 3 to 4hrs daily, the budget should limit to Rs.4000, also age criteria of users is above 10 yrs of age. Machine should indicate after completion of task and turn off automatically, also store the crushed waste.
 
