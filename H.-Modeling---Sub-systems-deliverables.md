@@ -13,7 +13,7 @@
 ![OPENING](https://user-images.githubusercontent.com/83571556/125924770-cd4921e5-256e-498b-8de0-0d8b4427b430.png)
 
 # Bill of Materials
-![Ss1_bill](https://user-images.githubusercontent.com/83571556/124084949-26ab8f00-da6d-11eb-8463-eb8997b66625.png)
+![Screenshot (220)](https://user-images.githubusercontent.com/83571556/125938795-60f62e7f-3e95-4b2a-8b5e-58642d34744b.png)
 
 
 # **Subsystem 2- Crushing Unit**
@@ -35,7 +35,7 @@
 
 
 # Bill of Materials
-![SS2_bill](https://user-images.githubusercontent.com/83571556/124084933-23b09e80-da6d-11eb-9504-024fb171df56.png)
+![Screenshot (219)](https://user-images.githubusercontent.com/83571556/125938812-4b6eb3d1-1d4c-40ba-98af-e7565e0d3fb8.png)
 
 # **Subsystem 3- Indication**
 # Flowchart
