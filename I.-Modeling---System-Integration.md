@@ -1,9 +1,3 @@
-# FLOWCHART
-![OF](https://user-images.githubusercontent.com/83571556/125940527-fcbd189e-f3ca-4a97-9c4b-1b67325a514c.png)
-
-# CIRCUIT
-![CIRCUIT](https://user-images.githubusercontent.com/83571556/125940737-c76b64f2-1591-4bb2-8429-f51632400248.png)
-
 
 # 3 D MODEL
 ![view](https://user-images.githubusercontent.com/83571556/125930541-f9dd551c-39d7-4b49-be97-f5db3c11cc39.png)
@@ -23,6 +17,13 @@
 
 ## FRONT VIEW
 ![front](https://user-images.githubusercontent.com/83571556/125930423-88451295-462e-4a1e-8740-161dc4590589.png)
+# FLOWCHART
+![OF](https://user-images.githubusercontent.com/83571556/125940527-fcbd189e-f3ca-4a97-9c4b-1b67325a514c.png)
+
+# CIRCUIT
+![CIRCUIT](https://user-images.githubusercontent.com/83571556/125940737-c76b64f2-1591-4bb2-8429-f51632400248.png)
+
+
 
 
 
