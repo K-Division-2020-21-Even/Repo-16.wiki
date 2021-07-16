@@ -44,7 +44,7 @@
 ## Concept 3
 
 
-![concept](https://user-images.githubusercontent.com/83571556/125195027-71998380-e271-11eb-8c3b-b61c6774be6b.jpeg)
+![concept](https://user-images.githubusercontent.com/83571556/125943035-16becd20-aa45-42f3-94ba-7d1193fc62ab.jpg)
 
 ## Concept 4
 
