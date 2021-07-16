@@ -15,11 +15,6 @@
 ## Blade support
 ![OPENING](https://user-images.githubusercontent.com/83571556/125924770-cd4921e5-256e-498b-8de0-0d8b4427b430.png)
 
-
-
-### LCD Screen
-![LCD](https://user-images.githubusercontent.com/83571556/124088262-688a0480-da70-11eb-9b5e-e14ded02f026.png)
-
 # Bill of Materials
 ![Ss1_bill](https://user-images.githubusercontent.com/83571556/124084949-26ab8f00-da6d-11eb-8463-eb8997b66625.png)
 
@@ -44,11 +39,6 @@
 ![BODY](https://user-images.githubusercontent.com/83571556/125924730-80129753-9632-4c86-9f3e-848b6f7c2e1d.png)
 
 
-## Electronic Components
-### Diode
-![diode](https://user-images.githubusercontent.com/83571556/124088304-7049a900-da70-11eb-903b-c682f58b2386.png)
-
-
 # Bill of Materials
 ![SS2_bill](https://user-images.githubusercontent.com/83571556/124084933-23b09e80-da6d-11eb-9504-024fb171df56.png)
 
@@ -64,7 +54,7 @@ Subsystem 3- Indication**
 
 # 3 D Model
 ## Bin where the sensor must be attached
-![bin](https://user-images.githubusercontent.com/83571556/123950099-f4dcee80-d9c0-11eb-9e93-6fd98634666e.png)
+![bin](https://user-images.githubusercontent.com/83571556/125930410-8571f140-f0c2-4f08-aceb-8d4882f182e9.png)
 ## Bin support
 ![BIN SUPPORT](https://user-images.githubusercontent.com/83571556/125924711-88dc91a9-841a-41b9-8ca4-f9aed291a398.png)
 ## Wheels for motion
