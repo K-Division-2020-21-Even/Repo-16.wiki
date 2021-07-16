@@ -1,5 +1,5 @@
 # FLOWCHART
-![Integrated flowchart (2)](https://user-images.githubusercontent.com/83571556/124627772-750dc300-de9d-11eb-95a9-f837c66b43a4.jpeg)
+![OF](https://user-images.githubusercontent.com/83571556/125940527-fcbd189e-f3ca-4a97-9c4b-1b67325a514c.png)
 
 # CIRCUIT
 ![Integrated Circuit](https://user-images.githubusercontent.com/83571556/124627799-79d27700-de9d-11eb-8fdb-ec3c24c705df.png)
@@ -26,7 +26,7 @@
 
 
 
-# BILL
+# BILL OF MATERIALS
 ![BILL](https://user-images.githubusercontent.com/83571556/125194595-9987e780-e26f-11eb-8d28-be851ea470cb.png)
 
 
