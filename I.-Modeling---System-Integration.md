@@ -1,18 +1,8 @@
-# FLOWCHART
-![OF](https://user-images.githubusercontent.com/83571556/125940527-fcbd189e-f3ca-4a97-9c4b-1b67325a514c.png)
-
-# CIRCUIT
-![CIRCUIT](https://user-images.githubusercontent.com/83571556/125940737-c76b64f2-1591-4bb2-8429-f51632400248.png)
-
-
 # 3 D MODEL
 ![view](https://user-images.githubusercontent.com/83571556/125930541-f9dd551c-39d7-4b49-be97-f5db3c11cc39.png)
 
 ## TOP VIEW
 ![top (2)](https://user-images.githubusercontent.com/83571556/125930451-332b742d-7ba4-430b-b3cc-4c9119546e2e.png)
-
-
-
 
 ## BOTTOM VIEW
 ![bottom](https://user-images.githubusercontent.com/83571556/125930504-3360bec9-cb07-4791-ab02-7a5aa30686d1.png)
@@ -24,7 +14,11 @@
 ## FRONT VIEW
 ![front](https://user-images.githubusercontent.com/83571556/125930423-88451295-462e-4a1e-8740-161dc4590589.png)
 
+# FLOWCHART
+![OF](https://user-images.githubusercontent.com/83571556/125940527-fcbd189e-f3ca-4a97-9c4b-1b67325a514c.png)
 
+# CIRCUIT
+![CIRCUIT](https://user-images.githubusercontent.com/83571556/125940737-c76b64f2-1591-4bb2-8429-f51632400248.png)
 
 # BILL OF MATERIALS
 ![BILL](https://user-images.githubusercontent.com/83571556/125194595-9987e780-e26f-11eb-8d28-be851ea470cb.png)
