@@ -18,8 +18,7 @@
 
 # **Subsystem 2- Crushing Unit**
 # Flowchart
-![SF2](https://user-images.githubusercontent.com/83571556/125937050-33248469-fb5a-4995-823d-291ee29bde01.jpg)
-
+![SF2](https://user-images.githubusercontent.com/83571556/125937469-c6157155-53f6-42b4-9d5f-cade2d510e3f.jpg)
 
 # Circuit Diagram
 ## Machine ON/OFF
