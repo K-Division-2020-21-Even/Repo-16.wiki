@@ -15,7 +15,18 @@
 
 
 # Bill of Materials
-![Screenshot (220)](https://user-images.githubusercontent.com/83571556/125938795-60f62e7f-3e95-4b2a-8b5e-58642d34744b.png)
+|Sl.No.|Part Name|Materials|Description|Quantity|
+|------|---------|---------|-----------|--------|
+|1|Bin|	Plastic (Polythene)|20cm long, 17cm wide, 30cm height|1|
+|2|DC Motor|-|1000rpm, 12V operating voltage|1|
+|3|Blades|Carbon steel|20cm long, 5cm wide, 0.5cm thick|1|
+|4|Sheet(body)|Stainless steel|2ft long,1ft wide,0.2cm thick|2|
+|5|Resistor|Carbon|220 ohm, 5% tolerance|3|
+|6|Bread board|Plastic/Nickel|Mini 170 points|1|
+|7|LED|Fiber Glass|Electronic Component|3|
+|8|Jumper Wires|-|-|6|
+|9|Micro Controller|Arduino UNO R3|Atmega328|1|
+
 
 
 # **Subsystem 2- Crushing Unit**
@@ -37,7 +48,12 @@
 ![on_off](https://user-images.githubusercontent.com/83571556/123967492-fd8af000-d9d3-11eb-8c07-8c28c3f35364.png)
 
 # Bill of Materials
-![Screenshot (219)](https://user-images.githubusercontent.com/83571556/125938812-4b6eb3d1-1d4c-40ba-98af-e7565e0d3fb8.png)
+|Sl.No.|Part Name|Materials|Description|Quantity|
+|------|---------|---------|-----------|--------|
+|1|Micro Controller|Arduino UNO R3|Atmega328|1|
+|2|Resistor|Carbon|220 ohm, 5% tolerance|2|
+|3|PIR Sensor|Copper|3.3V-5V operating voltage, Detecting range 6m|1|
+|4|Jumper Wires|-|-|3|
 
 # **Subsystem 3- Indication**
 
@@ -68,5 +84,13 @@
 
 
 # Bill of Materials
-![SS3_bill](https://user-images.githubusercontent.com/83571556/124084903-1bf0fa00-da6d-11eb-89c1-18d0d86099e9.png)
+
+|Sl.No.|Part Name|Materials|Description|Quantity|
+|------|---------|---------|-----------|--------|
+|1|Micro Controller|Arduino UNO R3|Atmega328|1|
+|2|Ultrasonic Distance sensor|Brass|5V operating voltage|1|
+|3|Piezo buzzer|Plastic|5V-12V operating voltage|1|
+|4|Resistor|Carbon|220 ohm, 5% tolerance|1|
+|5|LED|Fiber Glass|Electronic Component|1|
+|6|Jumper wires|-|-|12|
 
