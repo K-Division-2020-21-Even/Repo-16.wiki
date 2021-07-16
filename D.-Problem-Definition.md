@@ -14,13 +14,13 @@ S.No.|Questions|Answers|O/C/F
  7|What should be the mode of the source provider?|AC source| Objective
  8|Should the machine indicate after the task is done?|Yes| Function
  9|Does the machine have to be user friendly?|Yes| Objective
- 8|Which age group is going to be the users?|10+| Constraint
- 9|In what form should the waste be?|Tiny particles| Objective
-10|What is the working duration of the machine?|2 to 3hrs | Constraint
-11|Does it need wheels for moving from one place to other?|Yes| Objective
-12|Any extra feature to be added?|The machine should turn off on its own once the task is done| Function
-13|Is it required to be hygienic?|Yes| Objective
-14|Should the waste be stored?|Yes| Function
+10|Which age group is going to be the users?|10+| Constraint
+11|In what form should the waste be?|Tiny particles| Objective
+12|What is the working duration of the machine?|2 to 3hrs | Constraint
+13|Does it need wheels for moving from one place to other?|Yes| Objective
+14|Any extra feature to be added?|The machine should turn off on its own once the task is done| Function
+15|Is it required to be hygienic?|Yes| Objective
+16|Should the waste be stored?|Yes| Function
 
 ### 1.2  Basic Survey and Requirements
 
