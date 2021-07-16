@@ -1,9 +1,6 @@
 # **Subsystem 1- Handling Cups**
 # Flowchart
-
-![SENSE](https://user-images.githubusercontent.com/83571556/125922887-cf5b8d42-4c1e-4b8d-b87a-c087b185d9ed.png)
-
-
+![SF1](https://user-images.githubusercontent.com/83571556/125937039-695388a4-c6cf-4b35-a19f-3256e30fb603.jpg)
 
 # Circuit Diagram
 ## Sense Cups
@@ -21,7 +18,7 @@
 
 # **Subsystem 2- Crushing Unit**
 # Flowchart
-![ss2](https://user-images.githubusercontent.com/83571556/123948653-48e6d380-d9bf-11eb-986b-836aac50e1e3.png)
+![SF2](https://user-images.githubusercontent.com/83571556/125937050-33248469-fb5a-4995-823d-291ee29bde01.jpg)
 
 
 # Circuit Diagram
@@ -44,7 +41,8 @@
 
 # **Subsystem 3- Indication**
 # Flowchart
-![ss3](https://user-images.githubusercontent.com/83571556/123948666-4c7a5a80-d9bf-11eb-8b5d-0113f265ad2c.png)
+![SF3](https://user-images.githubusercontent.com/83571556/125937026-242c2717-8e2a-4219-9ce5-b8c2ca74d295.jpg)
+
 # Circuit Diagram
 ## Indication of completion 
 ![sense cups](https://user-images.githubusercontent.com/83571556/123965554-2f9b5280-d9d2-11eb-9344-723c5288f520.png)
