@@ -46,7 +46,6 @@
 |14|PIR Sensor|Copper|3.3V-5V operating voltage, Detecting range 6m|1|	
 |15|Ultrasonic Distance sensor|Brass|5V operating Voltage|2|	
 |16|Piezo buzzer|Plastic|5V-12V operating Voltage|1|	
-|17|Vibration motor|-|1v - 4V operating voltage|1|	
 
 
 
