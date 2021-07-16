@@ -11,13 +11,9 @@
 
 # 3 D Model
 ## Cup Entering part
-![cup_entry](https://user-images.githubusercontent.com/83571556/123950133-fdcdc000-d9c0-11eb-9e05-f1f41f70b8d9.png)
-### Robotic arm
-![Screenshot (181)](https://user-images.githubusercontent.com/83571556/125604851-3ff0a2a0-f496-42ee-beca-d61d2a628f83.png)
-## Electronic Components
-### PIR Sensor
-![PIR](https://user-images.githubusercontent.com/83571556/124088335-793a7a80-da70-11eb-96aa-5e9b8c0ce033.png)
-
+![TOP](https://user-images.githubusercontent.com/83571556/125924839-815ce5ac-6e9b-49d2-a744-df8f1db011c7.png)
+## Blade support
+![OPENING](https://user-images.githubusercontent.com/83571556/125924770-cd4921e5-256e-498b-8de0-0d8b4427b430.png)
 
 
 
@@ -40,16 +36,17 @@
 # 3 D Model
 ## Motor
 ![AC motor](https://user-images.githubusercontent.com/83571556/123950077-ee4e7700-d9c0-11eb-8830-2e6d58c1a704.png)
+## Motor support
+![MOTOR SUPPORT](https://user-images.githubusercontent.com/83571556/125924755-2454b97d-c71b-441c-b0aa-24a0a3aaf1cc.png)
 ## Blade
-![blade](https://user-images.githubusercontent.com/83571556/123950113-f7d7df00-d9c0-11eb-8db6-6870d620081b.png)
+![BLADE](https://user-images.githubusercontent.com/83571556/125924721-ef45f078-756a-47e1-b1b9-9b7e9ae9eb50.png)
 ## Box
-![box](https://user-images.githubusercontent.com/83571556/123950120-fa3a3900-d9c0-11eb-972d-2d32c4fea984.png)
+![BODY](https://user-images.githubusercontent.com/83571556/125924730-80129753-9632-4c86-9f3e-848b6f7c2e1d.png)
+
 
 ## Electronic Components
 ### Diode
 ![diode](https://user-images.githubusercontent.com/83571556/124088304-7049a900-da70-11eb-903b-c682f58b2386.png)
-### Press Button
-![Press button](https://user-images.githubusercontent.com/83571556/124088367-7f305b80-da70-11eb-8f9e-23f790935cde.png)
 
 
 # Bill of Materials
@@ -68,6 +65,8 @@ Subsystem 3- Indication**
 # 3 D Model
 ## Bin where the sensor must be attached
 ![bin](https://user-images.githubusercontent.com/83571556/123950099-f4dcee80-d9c0-11eb-9e93-6fd98634666e.png)
+## Bin support
+![BIN SUPPORT](https://user-images.githubusercontent.com/83571556/125924711-88dc91a9-841a-41b9-8ca4-f9aed291a398.png)
 ## Wheels for motion
 ![Wheel](https://user-images.githubusercontent.com/83571556/123950165-03c3a100-d9c1-11eb-89e7-9c8d467eb0be.png)
 
