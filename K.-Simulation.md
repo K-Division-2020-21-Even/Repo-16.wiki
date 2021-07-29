@@ -5,6 +5,6 @@
 ![circuit gif](https://user-images.githubusercontent.com/83571556/127556403-a3a65076-6311-4d42-9937-86c7184da59e.gif)
 
 # IPT Files of 3 D Model
+[Automatic Cup Crusher.zip](https://github.com/K-Division-2020-21-Even/Repo-16/files/6903288/Automatic.Cup.Crusher.zip)
 
 
-# Circuit File 
