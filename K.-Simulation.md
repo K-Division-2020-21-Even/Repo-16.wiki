@@ -3,3 +3,8 @@
 
 # Circuit Simulation
 ![circuit gif](https://user-images.githubusercontent.com/83571556/127556403-a3a65076-6311-4d42-9937-86c7184da59e.gif)
+
+# IPT Files of 3 D Model
+
+
+# Circuit File 
